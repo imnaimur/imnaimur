@@ -36,30 +36,6 @@
 
 </div>
 
-<div style="text-align:center;">
-
-## 🔬  Projects : 
-<strong>Logistics KPI Analysis & Performance Optimization</strong>
-<a href="https://public.tableau.com/app/profile/naimur.rahman5472/viz/order_analysis_dashboard/order_analysis?publish=yes">Tablue Dashboard: Order Analysis Dashboard</a>
-<ul>
-  <li> Analyzed logistics operations across six hubs using PostgreSQL, developing CTE-based queries to evaluate hub utilization, delivery performance, agent productivity and order-holding trends.</li>
-<li>Developed interactive Tableau dashboards and scenario-based agent redistribution analysis, projecting improved hub utilization from 56.2–95.9% to 72–84% across six hubs.</li>
-</ul>
-
-<strong>Residential Property Price Analysis</strong>
-<ul>
-    <li>item Applied IQR and percentile-based outlier detection, correlation analysis, domain knowledge, ANOVA F-test and Tukey's HSD for data cleaning and feature selection.</li>
-    <li> Refined the dataset from 20,723 rows and 24 features to 14,174 rows and 16 features, retaining approximately 68.4% of the original records and reducing the feature count by 33.3%.</li>
-</ul>
-<!-- **🧠 A Lightweight Multi-Modal Deep Learning Framework for Brain Tumor Segmentation & Classification Using MRI :**  </br>
-End-to-end deep learning pipeline on the **BraTS2024 GLI** dataset — 2.5D Attention U-Net for segmentation, custom ResNet-10 for classification, fused via a novel SMM-Fusion gating architecture. Evaluated across Dice, IoU, F1, and ROC-AUC on multilabel tumor subregions.
-**🏠 Residential Flat Price Predictor** *(Regression)* **:** </br>
-End-to-end regression pipeline predicting Dhaka flat prices using XGBoost, LightGBM, and Random Forest, with feature engineering via PCA and ANOVA F-test.
-**📊 Flat Price Justification Model** *(Classification)* **:** </br>
-Binary classification system determining whether a listed flat price is justified relative to market data — built on engineered features from the regression project.
-📂 Explore the full repos below. -->
-
-</div>
 
 <div style="text-align:center;">
 
@@ -77,15 +53,15 @@ Binary classification system determining whether a listed flat price is justifie
 ![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 ### Data Visualization & Business Intelligence
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
 
 ### Database Management
+![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 ### Machine Learning & Deep Learning
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
@@ -101,7 +77,7 @@ Binary classification system determining whether a listed flat price is justifie
 
 
 
-<div style="text-align:center;">
+<!-- <div style="text-align:center;">
 
 # 📊 GitHub Stats:
 
@@ -132,7 +108,7 @@ Binary classification system determining whether a listed flat price is justifie
 
 </div>
 
-<!-- <div style="text-align:center;">
+<div style="text-align:center;">
 
 ### 🔝 Top Contributed Repo
 
@@ -140,10 +116,3 @@ Binary classification system determining whether a listed flat price is justifie
 
 </div> -->
 
-<div style="text-align:center;">
-
-## 💰 You can help me by Donating
-
-[![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/imnaimur)
-
-</div>
